@@ -1,15 +1,19 @@
-# 末班电梯 · The Last Lift
+# 末班电梯 · The Last Lift 4.18.0
 
 **抢先体验 · Early access · Acceso anticipado**
 
-[开始游戏](https://luwenjieph-cyber.github.io/last-lift-play/?lang=zh) — 看清走廊里的来客，把握关门时机。
+**[开始游戏](https://luwenjieph-cyber.github.io/last-lift-play/?lang=zh)** · [4.18 更新手册](https://luwenjieph-cyber.github.io/last-lift-play/guide-zh.html)
 
-[Play](https://luwenjieph-cyber.github.io/last-lift-play/?lang=en) — Watch the hallway and decide when to close the doors.
+停电了。听见脚步时，你会再等一秒，还是马上关门？
 
-[Jugar](https://luwenjieph-cyber.github.io/last-lift-play/?lang=es) — Observa el pasillo y decide cuándo cerrar las puertas.
+**[Start game](https://luwenjieph-cyber.github.io/last-lift-play/?lang=en)** · [4.18 player guide](https://luwenjieph-cyber.github.io/last-lift-play/guide-en.html)
 
-[游戏海报 · Poster](https://luwenjieph-cyber.github.io/last-lift-play/poster.jpg) · [游戏厅 · Arcade](https://luwenjieph-cyber.github.io/wenjie-games/)
+The power is out. You hear footsteps. Wait another second, or close the doors?
 
-[下载试玩包 · Download · Descargar](https://github.com/luwenjieph-cyber/last-lift-play/releases/tag/web-preview-20261221) · last-lift-play-web-preview.zip
+**[Empezar a jugar](https://luwenjieph-cyber.github.io/last-lift-play/?lang=es)** · [Guía de la versión 4.18](https://luwenjieph-cyber.github.io/last-lift-play/guide-es.html)
 
-![末班电梯 · The Last Lift](poster.jpg)
+Se ha ido la luz. Oyes pasos. ¿Esperas un segundo más o cierras la puerta?
+
+[下载 / Download / Descargar · Web + Windows](https://github.com/luwenjieph-cyber/last-lift-play/releases/tag/v4.18.0) · [Support](https://luwenjieph-cyber.github.io/last-lift-play/support/) · [Privacy](https://luwenjieph-cyber.github.io/last-lift-play/support/privacy.html) · [Arcade](https://luwenjieph-cyber.github.io/wenjie-games/)
+
+![The Last Lift 4.18](scene-zh.jpg)
