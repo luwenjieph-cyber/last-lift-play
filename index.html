@@ -47,7 +47,19 @@ function selectPhoto(i){
    const image=btn.querySelector('img');if(image.getAttribute('src')!==shot(k))image.src=shot(k)
  })
 }
-thumbs.forEach((btn,i)=>{btn.addEventListener('click',()=>selectPhoto(i));
+thumbs.forEach((btn,i)=>{
+ let contact=null;
+ btn.addEventListener('pointerdown',e=>{
+   contact=e.pointerType==='touch'&&e.isPrimary?{id:e.pointerId,x:e.clientX,y:e.clientY}:null
+ });
+ btn.addEventListener('pointercancel',()=>contact=null);
+ btn.addEventListener('pointerup',e=>{
+   const p=contact;contact=null;
+   if(!p||p.id!==e.pointerId||Math.hypot(e.clientX-p.x,e.clientY-p.y)>12)return;
+   const r=btn.getBoundingClientRect();
+   if(e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom&&active!==i)selectPhoto(i)
+ });
+ btn.addEventListener('click',()=>{if(active!==i)selectPhoto(i)});
  btn.addEventListener('keydown',ev=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(ev.key))return;
    ev.preventDefault();selectPhoto(ev.key==='Home'?0:ev.key==='End'?thumbs.length-1:i+(ev.key==='ArrowRight'?1:-1));thumbs[active].focus()})
 });
